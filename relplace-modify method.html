@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Replace-Modify Methods</h1>
+
+    <script>
+
+        // Replace 'Python' with 'Java' in I Love Python'
+        let s1 = "I love Python";
+        console.log(s1.replace("Python", "Java"));
+
+        // Remove leading and trailing spaces
+        let s2 = "   Hello World   ";
+        console.log(s2.trim());
+
+        // repalce all spaces with underscore
+        let s3 = "Hello World JavaScript";
+        console.log(s3.replaceAll(" ", "_"));
+
+        // Replace all occurrences of 'a' with '@'
+        let s4 = "banana";
+        console.log(s4.replaceAll("a", "@"));
+
+        // Remove extra spaces from user input
+        let s5 = "  Hello    World   ";
+        console.log(s5.trim().replace(/\s+/g, " "));
+    </script>
+</body>
+
+</html>

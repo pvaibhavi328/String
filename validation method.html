@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Validation Methods </h1>
+
+    <script>
+
+        // 1.Check whether python contains only letters
+        let s1 = "Python";
+        console.log(/^[A-Za-z]+$/.test(s1));
+
+        // 2.Check whether '12345' contains only digits
+        let s2 = "12345";
+        console.log(/^\d+$/.test(s2));
+
+        // 3.Check whether 'Python123' is alphanumeric
+        let s3 = "Python123";
+        console.log(/^[A-Za-z0-9]+$/.test(s3));
+
+        // 4.Check whether 'python' is lowercase
+        let s4 = "python";
+        console.log(s4 === s4.toLowerCase());
+
+        // 5.Check whether 'PYTHON' is uppercase
+        let s5 = "PYTHON";
+        console.log(s5 === s5.toUpperCase());
+    </script>
+</body>
+
+</html>

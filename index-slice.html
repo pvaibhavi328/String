@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+
+<body>
+    <h1> Indexing and Slicing Methods</h1>
+
+    <script>
+        // 1.Print first 4 character of 'Technology'
+
+        let name = 'Technology';
+        console.log(name.slice(0, 4));
+
+        // 2.Print all character from index 3 to end of 'Technology'
+
+        let s1 = 'Technology';
+        console.log(s1.slice(3));
+
+        // 3.Print first 5 character
+
+        let s2 = 'Programming';
+        console.log(s2.slice(0, 5));
+
+        // 4.Extract 'Learning' from 'MachineLearning'
+
+        let s3 = 'MachineLearning';
+        console.log(s3.slice(7));
+
+        // 5.Reverse the string 'Python' using slicing
+        let subject = "Python";
+        let reverseStr = subject.split("").reverse().join("");
+
+        console.log(reverseStr);
+        
+    </script>
+</body>
+
+</html>
